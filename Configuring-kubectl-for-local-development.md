@@ -1,4 +1,4 @@
-kubectl is cli for kubernates, Which comes very handy while doing local development on sf broker.
+kubectl is kubernates cli, Which comes very handy while doing local development on sf broker.
 
 To install kubectl:
 
